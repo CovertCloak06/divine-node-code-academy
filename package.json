@@ -51,7 +51,7 @@
     "@vitest/ui": "^1.0.0",
     "commitizen": "^4.3.1",
     "cz-conventional-changelog": "^3.3.0",
-    "happy-dom": "^20.1.0",
+    "happy-dom": "^20.3.3",
     "hygen": "^6.2.11",
     "jsdom": "^27.4.0",
     "license-checker": "^25.0.1",
